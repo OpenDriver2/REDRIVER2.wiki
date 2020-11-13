@@ -1,3 +1,5 @@
+## Retail
+
 There are two known versions of the released game which has little differences
 
 - 1.0 - Initial issue - REDRIVER2 is based on **1.0 Italian**
