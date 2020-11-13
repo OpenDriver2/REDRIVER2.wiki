@@ -1,5 +1,3 @@
-# Installation instructions
-
 ## Game version information
 There are two known different version of the game.
 
