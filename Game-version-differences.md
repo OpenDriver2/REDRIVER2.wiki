@@ -14,6 +14,13 @@ Content differences from 1.0:
 - Chicago - blocked road near **"Chicago Water Tower"** landmark
 - **TODO...**
 
-## Other "bootleg" versions
+## "Bootleg" versions
 
+*Beta* and *Release candidate* versions of the game
+Known as **v5.4 or v5.5** (Oct 1 2000) and **v5.6 Code Review** (Oct 10 2000)
+To be described...
+
+## Demo (alpha) versions
+
+Known as **v1.6 alpha** (Aug 11 2000) and **v1.7 alpha** (Aug 15 2000)
 To be described...
