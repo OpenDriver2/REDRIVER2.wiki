@@ -5,7 +5,7 @@ There are two known versions of the released game which has little differences
 
 We'll look at **differences** between first and second issues:
 - different height map code
-- 1. Havana's secret base (secret car location) ground is not solid in REDRIVER 2 and 1.0
+- 1. Havana - secret base (secret car location) ground is not solid in **REDRIVER2** and **1.0**
 - rebuild level files
 - 1. Chicago - blocked road near **"Chicago Water Tower"** landmark
 
