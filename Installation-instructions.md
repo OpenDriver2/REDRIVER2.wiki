@@ -33,4 +33,4 @@ Supported versions:
 6. Repeat steps for CD2
 
 # After you've done all the steps
-Just start **REDRIVER2.exe** (red RED2 icon) and enjoy the game!
+Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game!
