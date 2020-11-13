@@ -18,32 +18,20 @@ Supported versions:
 ## Installing (Windows)
 - Download [jPSXdec](https://github.com/m35/jpsxdec/releases) and install latest Java
 - Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
-- Extract game ISO or BIN/CUE to your folder (next referred as **<your_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) so it will look like this:
-
-![](https://i.ibb.co/jVXCc0C/extract.png)
+- Extract game ISO or BIN/CUE to your folder (next referred as **<your_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) [so it will look like this](https://i.ibb.co/jVXCc0C/extract.png)
 
 - (Optional) go to **<your_folder>\DRIVER2\FMV** and delete all files. Also delete all **<your_folder>\DRIVER2\XA** files
 
-- Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_folder>**
+- Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 
-![](https://i.ibb.co/YpdFLGH/replace.png)
+### Retrieving game video and audio
 
-![](https://i.ibb.co/ZKwsVfh/result.png)
+1. Run jPSXdec and open your CD1 ISO or BIN/CUE file
+2. change **Directory** to  **<your_folder>** on hard drive
+3. In bottom of jPSXdec window open dropdown menu and select **All videos** and push **Select...**
+4. Repeat previous step but instead select **All audio (excluding video audio)** [(graphic example)](https://i.ibb.co/wwD01fQ/jpsxproc.png)
+5. Click **Save All Selected** and check if AVI and WAV files are going to be saved [(graphic example)](https://i.ibb.co/PxpzYyy/jpsxproc2.png)
+6. Repeat steps for CD2
 
-- Run jPSXdec and open your CD1 ISO or BIN/CUE file
-- change **Directory** to  **<your_folder>** on hard drive
-- In bottom of jPSXdec window open dropdown menu and select **All videos** and push **Select...**
-- Repeat previous step but instead select **All audio (excluding video audio)**
-
-![](https://i.ibb.co/wwD01fQ/jpsxproc.png)
-
-- Click **Save All Selected** and check if AVI and WAV files are going to be saved
-
-![](https://i.ibb.co/PxpzYyy/jpsxproc2.png)
-
-- Repeat for CD2
-
-## Running
-Release or built artifacts requires [32 bit (x86) version of VC++ redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe)
-
-Just start REDRIVER2.exe (red RED2 icon) and enjoy the game!
+# After you've done all the steps
+Just start **REDRIVER2.exe** (red RED2 icon) and enjoy the game!
