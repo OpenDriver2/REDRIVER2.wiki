@@ -29,7 +29,7 @@ Supported versions:
 2. change **Directory** to  **<your_folder>** on hard drive
 3. In bottom of jPSXdec window open dropdown menu and select **All videos** and push **Select...**
 4. Repeat previous step but instead select **All audio (excluding video audio)** [(graphic example)](https://i.ibb.co/wwD01fQ/jpsxproc.png)
-5. Click **Save All Selected** and check if AVI and WAV files are going to be saved [(graphic example)](https://i.ibb.co/PxpzYyy/jpsxproc2.png)
+5. Click **Save All Selected** and check if AVI and WAV files are going to be saved, then hit **Start** [(graphic example)](https://i.ibb.co/PxpzYyy/jpsxproc2.png)
 6. Repeat steps for CD2
 
 # After you've done all the steps
