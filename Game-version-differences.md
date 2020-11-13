@@ -10,8 +10,8 @@ Code differences:
 
 Content differences:
 - Rebuilt level files
-- Havana - secret base (secret car location) ground is not solid in **REDRIVER2** and **1.0** due to code differences
-- Chicago - blocked road near **"Chicago Water Tower"** landmark
+- Havana 1.1 - secret base (secret car location) ground is not solid in **REDRIVER2** and **1.0** due to code differences
+- Chicago 1.1 - blocked road near **"Chicago Water Tower"** landmark
 - **TODO...**
 
 ## Other "bootleg" versions
