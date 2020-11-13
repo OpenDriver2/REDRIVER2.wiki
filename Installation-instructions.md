@@ -1,5 +1,5 @@
 ## Game version information
-There are two known different version of the game.
+There are two known versions of the game which has little [differences](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
 
 See http://redump.org/discs/quicksearch/driver-2/ for more information
 
