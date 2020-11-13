@@ -19,7 +19,7 @@ Supported versions:
 - Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
 - Extract game ISO or BIN/CUE to your folder (next referred as **<your_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) [so it will look like this](https://i.ibb.co/jVXCc0C/extract.png)
 
-- (Optional) go to **<your_folder>\DRIVER2\FMV** and delete all files. Also delete all **<your_folder>\DRIVER2\XA** files
+- (Optional) go to **<your_folder>\DRIVER2\FMV** and delete all .STR files (and keep .SBN). Also delete all **<your_folder>\DRIVER2\XA** files
 
 - Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 
