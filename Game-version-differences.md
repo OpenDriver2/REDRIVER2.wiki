@@ -23,10 +23,14 @@ Known versions:
 
 To be described...
 
-## Demo (alpha) versions
+Content of these versions is playable in **REDRIVER2** and **1.0** but certain missions may crash
 
-Known versions:
+## Other versions
+
+Demo:
 - **v1.6 alpha** (Aug 11 2000) - Euro Demo 64
 - **v1.7 alpha** (Aug 15 2000) - NTSC Demo
+
+Content of these versions is playable in **REDRIVER2** only but game is highly unstable due to lots of code differences
 
 To be described...
