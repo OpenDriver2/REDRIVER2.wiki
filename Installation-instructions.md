@@ -32,3 +32,5 @@ Supported versions:
 
 # After you've done all the steps
 Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game!
+
+Don't forget to check [control mapping](https://github.com/OpenDriver2/REDRIVER2/wiki/Controls) 
