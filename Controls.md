@@ -6,17 +6,21 @@ Mapping:
 
 |Control|Keyboard|Controller|
 |---|---|---|
-|Triangle|Z|Y|
-|Square|X|X|
-|Cross|C|A|
-|Circle|V|B|
-|L1|Left Shift|Left shoulder|
-|L2|Left Ctrl|Left trigger|
-|R1|Right Shift|Right shoulder|
-|R2|Right Ctrl|Right trigger|
-|Start|Enter|Start|
-|Select|Space|Back|
+|Handbrake|Space|Y|
+|Brake|Down arrow|X|
+|Accelerate|Up arrow|A|
+|Burnout|Right shift|B|
+|Fast steer|Right control|Left shoulder|
+|Horn|L|Right shoulder|
+|Look left|J|Left trigger|
+|Look right|K|Right trigger|
+|Pause|Esc|Start|
+|Change camera|C|Back|
 |D-pad|Arrows|D-pad|
+
+Keyboard controls can be redefined in **config.ini** file. To get a clue on key names please refer to [SDL2 keycode documentation](https://wiki.libsdl.org/SDL_Keycode)
+
+NOTE: Controller currently cannot be reconfigured
 
 Also controller supports analog controls. 
 - Moving any stick to right or up to maximum enables ANALOG mode
