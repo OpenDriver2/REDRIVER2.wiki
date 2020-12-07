@@ -2,7 +2,8 @@ Controls scheme is static and cannot be changed now but it perfeclty maps to any
 Also compatible with BthPS3
 
 By default keyboard controls are supported.
-Mapping:
+
+## Mapping:
 
 |Control|Keyboard|Controller|
 |---|---|---|
@@ -25,3 +26,24 @@ NOTE: Controller currently cannot be reconfigured
 Also controller supports analog controls. 
 - Moving any stick to right or up to maximum enables ANALOG mode
 - Pressing any keyboard controls disables ANALOG mode
+
+## Debug keys
+Game has some debug keys only available in developer builds.
+
+|Key|Action|
+|---|---|
+|1|Toggle position display|
+|2|Switch between collision debug modes|
+|3|Debug stats|
+
+*Psy-Cross* layer keys - really needed to debug PSX-style API:
+|Key|Action|
+|---|---|
+|F1|Toggle wireframe|
+|F2|Toggle textures|
+|F4|Change keyboard controllers|
+|F5|Toggle betwee PSX and HW clipping mode|
+|F6|Toggle Z-buffer|
+|F10|Dump VRAM|
+|F12|Save screenshot|
+|Backspace|Disable VSync wait for vblank|
