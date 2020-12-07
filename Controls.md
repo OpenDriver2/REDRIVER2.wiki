@@ -42,7 +42,7 @@ Game has some debug keys only available in developer builds.
 |F1|Toggle wireframe|
 |F2|Toggle textures|
 |F4|Change keyboard controllers|
-|F5|Toggle betwee PSX and HW clipping mode|
+|F5|Toggle between PSX and HW clipping mode|
 |F6|Toggle Z-buffer|
 |F10|Dump VRAM|
 |F12|Save screenshot|
