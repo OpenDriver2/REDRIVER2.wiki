@@ -22,6 +22,12 @@ Supported versions:
 
 - Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 
+## Installing (Linux)
+Steps are same as Windows except paths and you'll need to install additional libraries as game can be run only on **i386** platform:
+- `libsdl2-2.0-0:i386`
+- `libopenal:i386`
+- `libjpeg-turbo8:i386`
+
 ### Retrieving game video and audio
 0. Download [jPSXdec](https://github.com/m35/jpsxdec/releases) and install latest Java
 1. Run jPSXdec and open your **CD1** ISO or BIN/CUE file
