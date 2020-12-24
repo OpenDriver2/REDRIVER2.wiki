@@ -38,6 +38,6 @@ Steps are same as Windows except paths and you'll need to install additional lib
 6. Repeat steps 1-5 for **CD2** and it's *done*.
 
 # After you've done all the steps
-Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game!
+Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game! If you installed game incorrectly, you will see error messages.
 
 Don't forget to check [control mapping](https://github.com/OpenDriver2/REDRIVER2/wiki/Controls) 
