@@ -7,9 +7,9 @@ Supported versions:
 |CD serials|Region/Language|Description|Build date|Status|
 |---|---|---|---|---|
 |SLES-02993 / SLES-12993| PAL EU/English | **Initial** rev 1.0 | Oct 12 2000 |Full support
-|SLES-02993-P / SLES-12993-P| PAL EU/English | **Platinum** rev 1.1 | Oct 29 2000 |Playable, *buggy*
+|SLES-02993-P / SLES-12993-P| PAL EU/English | **Platinum** rev 1.1 | Oct 29 2000 |Playable, [buggy](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
 |SLUS-01161 / SLUS-01318| NTSC US/English | **Initial** rev 1.0| Oct 12 2000 |Full support
-|SLUS-01161GH / SLUS-01318GH| NTSC US/English |**Greatest Hits** rev 1.1| Oct 29 2000 |Playable, *buggy*
+|SLUS-01161GH / SLUS-01318GH| NTSC US/English |**Greatest Hits** rev 1.1| Oct 29 2000 |Playable, [buggy](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
 
 *Other languages to be supported later*
 
