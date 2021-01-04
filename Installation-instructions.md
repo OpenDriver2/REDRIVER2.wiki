@@ -28,7 +28,7 @@ Steps are same as Windows except paths and you'll need to install additional lib
 - `libopenal:i386`
 - `libjpeg-turbo8:i386`
 
-### Retrieving game video and audio
+## Retrieving game video and audio
 0. Download [jPSXdec](https://github.com/m35/jpsxdec/releases) and install latest Java
 1. Run jPSXdec and open your **CD1** ISO or BIN/CUE file
 2. change **Directory** to  **<your_folder>** on hard drive
