@@ -1,3 +1,8 @@
+## Before installation
+You need to own a copy of your both Driver 2 CDs to play the game. 
+
+For legal issues, project do not provide Driver 2 CD contents and you must obtain it by yourself.
+
 ## Game version information
 There are two known versions of the game which has little [differences](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
 
