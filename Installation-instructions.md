@@ -20,12 +20,12 @@ Supported versions:
 
 ## Installing (Windows)
 - Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
-- Extract game ISO or BIN/CUE to your folder (next referred as **<your_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) [so it will look like this](https://i.ibb.co/jVXCc0C/extract.png)
+- Extract game ISO or BIN/CUE to your folder (next referred as **<your_redriver2_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) [so it will look like this](https://i.ibb.co/jVXCc0C/extract.png)
 - If you have a **PAL** version, be sure to rename `DRIVER2/GFX/SPLASH1P.TIM` to `DRIVER2/GFX/SPLASH1N.TIM` (change **P** to **N**)
 
-- (Optional) go to **<your_folder>\DRIVER2\FMV** and delete all .STR files (and keep .SBN). Also delete all **<your_folder>\DRIVER2\XA** files
+- (Optional) go to **<your_redriver2_folder>\DRIVER2\FMV** and delete all .STR files (and keep .SBN). Also delete all **<your_redriver2_folder>\DRIVER2\XA** files
 
-- Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
+- Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_redriver2_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 
 ## Installing (Linux)
 Steps are same as Windows except paths and you'll need to install additional libraries as game can be run only on **i386** platform:
@@ -36,7 +36,7 @@ Steps are same as Windows except paths and you'll need to install additional lib
 ## Retrieving game video and audio
 0. Download [jPSXdec](https://github.com/m35/jpsxdec/releases) and install latest Java
 1. Run jPSXdec and open your **CD1** ISO or BIN/CUE file
-2. change **Directory** to  **<your_folder>** on hard drive
+2. change **Directory** to  **<your_redriver2_folder>** on hard drive
 3. In bottom of jPSXdec window open dropdown menu and select **All videos** and push **Select...**
 4. Repeat previous step but instead select **All audio (excluding video audio)** [(graphic example)](https://i.ibb.co/wwD01fQ/jpsxproc.png)
 5. Click **Save All Selected** and check if AVI and WAV files are going to be saved, then hit **Start** [(graphic example)](https://i.ibb.co/PxpzYyy/jpsxproc2.png)
