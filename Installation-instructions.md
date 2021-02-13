@@ -43,6 +43,9 @@ Steps are same as Windows except paths and you'll need to install additional lib
 6. Repeat steps 1-5 for **CD2** and it's *done*.
 
 # After you've done all the steps
+You also may need MSVC++ Redist 2016-2019 if you haven't already installed:
+https://aka.ms/vs/16/release/vc_redist.x86.exe
+
 Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game! If you installed game incorrectly, you will see error messages.
 
 Don't forget to check [control mapping](https://github.com/OpenDriver2/REDRIVER2/wiki/Controls) 
