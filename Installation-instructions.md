@@ -1,4 +1,4 @@
-Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions)
+Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:RU)
 
 ## Before installation
 You need to own a copy of your both Driver 2 CDs to play the game. 
