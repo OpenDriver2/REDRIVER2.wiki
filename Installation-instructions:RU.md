@@ -33,7 +33,7 @@
 
 ## Конвертирование видео и аудио
 0. Скачайте [jPSXdec](https://github.com/m35/jpsxdec/releases) и установите последнюю Java (если необходимо)
-1. Запустите jPSXdec откройте ISO или BIN/CUE file образ первого диска
+1. Запустите jPSXdec, откройте ISO или BIN/CUE file образ первого диска
 2. Смените папку в поле **Directory** на **<ВАША_ПАПКА_С_ИГРОЙ>**
 3. Внизу в окне jPSXdec раскройте выпадающее меню и выберите **All videos**, затем нажмите **Select...**
 4. Снова раскройте это выпадающее меню и выберите **All audio (excluding video audio)**, нажмите **Select...** [(пример)](https://i.ibb.co/wwD01fQ/jpsxproc.png)
