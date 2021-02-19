@@ -1,3 +1,5 @@
+Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions)
+
 ## Before installation
 You need to own a copy of your both Driver 2 CDs to play the game. 
 
@@ -46,6 +48,8 @@ Steps are same as Windows except paths and you'll need to install additional lib
 You also may need MSVC++ Redist 2016-2019 if you haven't already installed:
 https://aka.ms/vs/16/release/vc_redist.x86.exe
 
-Simply start **REDRIVER2.exe** (red RED2 icon) and enjoy the game! If you installed game incorrectly, you will see error messages.
+Simply start **REDRIVER2.exe** (red RED2 icon). If you installed game incorrectly, you will see error messages.
 
 Don't forget to check [control mapping](https://github.com/OpenDriver2/REDRIVER2/wiki/Controls) 
+
+Enjoy the improved Driver 2 PC version without emulation!
