@@ -21,13 +21,30 @@ By default keyboard controls are supported.
 |Change camera|C|Back|
 |D-pad|Arrows|D-pad|
 
-Keyboard controls can be redefined in **config.ini** file. To get a clue on key names please refer to [SDL2 keycode documentation](https://wiki.libsdl.org/SDL_Keycode)
-
-NOTE: Controller currently cannot be reconfigured
-
 Also controller supports analog controls. 
 - Moving any stick to right or up to maximum enables ANALOG mode
 - Pressing any keyboard controls disables ANALOG mode
+
+## Controls configuration
+
+Keyboard controls can be redefined in **config.ini** file. 
+To get a clue on keyboard key names please refer to [SDL2 keycode documentation](https://wiki.libsdl.org/SDL_Keycode)
+
+It is also possible to reconfigure controller
+
+Available button names:
+- a, b, x, y
+- back guide start
+- leftstick rightstick
+- leftshoulder rightshoulder
+- dpup dpdown dpleft dpright
+
+Available axis names:
+- leftx lefty
+- rightx righty
+- lefttrigger righttrigger
+
+Adding `-` before axis names makes it inverse, so -leftx inverse left stick X axis
 
 ## Debug keys
 Game has some debug keys only available in developer builds.
