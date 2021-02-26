@@ -32,15 +32,16 @@ Game has some debug keys only available in developer builds.
 
 |Key|Action|
 |---|---|
-|1|Toggle position display|
-|2|Switch between collision debug modes|
-|3|Debug stats|
+|1|Toggle position display (DEBUG ONLY)|
+|2|Switch between collision (DEBUG ONLY)|
+|3|Debug stats (DEBUG ONLY)|
 
 *Psy-Cross* layer keys - really needed to debug PSX-style API:
 |Key|Action|
 |---|---|
-|F1|Toggle wireframe|
-|F2|Toggle textures|
+|F1|Toggle wireframe (DEBUG ONLY)|
+|F2|Toggle textures (DEBUG ONLY)|
+|F3|Toggle bilinear filtering|
 |F4|Change keyboard controllers|
 |F5|Toggle between PSX and HW clipping mode|
 |F6|Toggle Z-buffer|
