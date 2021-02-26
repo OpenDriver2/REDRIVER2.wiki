@@ -13,8 +13,10 @@ By default keyboard controls are supported.
 |Burnout|Right shift|B|
 |Fast steer|Right control|Left shoulder|
 |Horn|L|Right shoulder|
-|Look left|J|Left trigger|
-|Look right|K|Right trigger|
+|Leave car|Enter|R3|
+|Look left|A|Left trigger|
+|Look right|D|Right trigger|
+|Look back|S|L3|
 |Pause|Esc|Start|
 |Change camera|C|Back|
 |D-pad|Arrows|D-pad|
