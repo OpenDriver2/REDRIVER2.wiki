@@ -12,7 +12,7 @@ Code differences:
 
 Content differences from 1.0:
 - Rebuilt level files
-- Havana - secret base (secret car location) ground is not solid in **REDRIVER2** due to code differences
+- Havana - attempt to fix secret base rendering by de-hardcoding with using surface indexes
 - Chicago - blocked road near **"Chicago Water Tower"** landmark
 - **TODO...**
 
