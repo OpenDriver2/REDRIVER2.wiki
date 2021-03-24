@@ -12,9 +12,9 @@
 |Сериийный номер|Регион/Язык|Описание|Дата компиляции PS-EXE|Статус|
 |---|---|---|---|---|
 |SLES-02993 / SLES-12993| PAL EU/English | **Initial** rev 1.0 | Oct 12 2000 |Полная поддержка
-|SLES-02993-P / SLES-12993-P| PAL EU/English | **Platinum** rev 1.1 | Oct 29 2000 |Играбельно, [с ошибками](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
+|SLES-02993-P / SLES-12993-P| PAL EU/English | **Platinum** rev 1.1 | Oct 29 2000 |Полная поддержка
 |SLUS-01161 / SLUS-01318| NTSC US/English | **Initial** rev 1.0| Oct 12 2000 |Полная поддержка
-|SLUS-01161GH / SLUS-01318GH| NTSC US/English |**Greatest Hits** rev 1.1| Oct 29 2000 |Играбельно, [с ошибками](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences).
+|SLUS-01161GH / SLUS-01318GH| NTSC US/English |**Greatest Hits** rev 1.1| Oct 29 2000 |Полная поддержка
 
 ## Установка (Windows)
 - Если у вас диски - снимите образы двух дисков **Driver 2** в формат ISO или BIN/CUE file (используя программу CDMage или UltraISO)
