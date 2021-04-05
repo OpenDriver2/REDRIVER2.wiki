@@ -22,7 +22,7 @@
 ### Effects/Visuals:
 - In-game cutscene subtitles
 - Improved draw distance and resolved glitches
-- Restored street lamp damage (see Havana at night)
+- Restored street lamp damage [(see Havana at night here)](https://github.com/OpenDriver2/REDRIVER2/wiki/Graphics-comparison-between-Driver-2-&-REDRIVER2)
 - Restored street light trails
 - Fixed some polygons not drawing (Chicago Goose island's white barrels)
 - Lost hubcaps are now preserved per car
