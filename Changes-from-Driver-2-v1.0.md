@@ -20,15 +20,14 @@
 - Added config option to disable Chicago bridges
 
 ### Effects/Visuals:
-- HUD overlays support widescreen mapping
 - In-game cutscene subtitles
 - Improved draw distance and resolved glitches
 - Restored street lamp damage (see Havana at night)
 - Restored street light trails
 - Fixed some polygons not drawing (Chicago Goose island's white barrels)
-- Car lost hubcaps are now bound to single car
-- Restored Havana secret car elevator sound
-- Restored multiplayer follow camera
+- Lost hubcaps are now preserved per car
+- Restored Havana secret base elevator sound
+- Restored multiplayer follow and tripod cameras
 - Restored car exhaust smoke
 - Leaves are now affected properly by player car and chased car
 - Fallen off hubcaps in Rio are now displayed
@@ -36,7 +35,8 @@
 - Added dots to cop sight cones on overhead map
 - Fixed tyre tracks incorrect appearance after burnouts
 - Fix tyre track creation on far distances and smoke in multiplayer
-- Added fieldOfView config setting
+- Field of view is adjustable in config
+- HUD overlays support widescreen mapping
 
 ### Film Director:
 - Fix camera invalidation bugs
