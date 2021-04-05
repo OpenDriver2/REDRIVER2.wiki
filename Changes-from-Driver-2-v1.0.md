@@ -23,7 +23,7 @@
 - HUD overlays support widescreen mapping
 - In-game cutscene subtitles
 - Improved draw distance and resolved glitches
-- Restored street lamp damage
+- Restored street lamp damage (see Havana at night)
 - Restored street light trails
 - Fixed some polygons not drawing (Chicago Goose island's white barrels)
 - Car lost hubcaps are now bound to single car
