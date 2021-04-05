@@ -1,3 +1,5 @@
+[Some few examples on graphics compared to original game](https://github.com/OpenDriver2/REDRIVER2/wiki/Graphics-comparison-between-Driver-2-&-REDRIVER2)
+
 ### Gameplay:
 - Improved cop AI batter logic to better balance difficulty
 - Restored Tanner felony (can be seen in two Vegas missions)
