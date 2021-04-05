@@ -11,7 +11,7 @@
 - Easier jump in "Boat Jump"
 - Fixed crash when starting "Escape to ferry" with special cars
 - Added Skip cutscene menu option when pausing during cutscene
-- Fixed Civ AI yielding on junctions (stuck cop cars in Havana)
+- Fixed Civ AI yielding on junctions (stuck cop cars in Havana now gone)
 - Improved logic behind transferring Tanner's on-foot felony to cars
 - Better car slots handling - no duplicate car models in Take a Ride
 - If player starts with cop car in Take a Ride it now will not give felony to player after re-entering
