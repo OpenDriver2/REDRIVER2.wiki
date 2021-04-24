@@ -1,4 +1,4 @@
-Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:RU)
+Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:RU)  
 Cette page est également disponible en [français](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:FR)
 
 ## Before installation
@@ -45,7 +45,6 @@ flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flath
 flatpak --user install flathub org.freedesktop.Platform/x86_64/20.08 -y
 flatpak --user install flathub org.freedesktop.Platform.Compat.i386/x86_64/20.08 -y
 flatpak --user install flathub org.freedesktop.Platform.GL32/x86_64/20.08 -y
-
 ```
 
 Finally, install the package: `flatpak install io.github.opendriver2.Redriver2.flatpak`
