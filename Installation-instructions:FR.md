@@ -35,7 +35,6 @@ Les étapes sont identiques à celles de Windows à l'exception des chemins et q
 - `libjpeg-turbo8:i386`
 ### Installation du paquet Flatpak
 Télécharger le fichier flatpak sur [Appveyor](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) et ajouter le dépôt flathub ainsi que les *runtimes*.  
-
 Vous pouvez enlever --user pour effectuer l'installation système. Des droits super-utilisateurs sont nécessaires si vous choisissez ce dernier.
 
 ```
@@ -45,7 +44,6 @@ flatpak --user install flathub org.freedesktop.Platform.Compat.i386/x86_64/20.08
 flatpak --user install flathub org.freedesktop.Platform.GL32/x86_64/20.08 -y
 ```
 Finalement, installer le paquet: `flatpak install io.github.opendriver2.Redriver2.flatpak`  
-
 Les fichiers du jeu Driver 2 doivent être déposés dans le dossier suivant: `~/.var/app/io.github.opendriver2.Redriver2/data`
 
 ## Obtenir le son et vidéo du jeu
