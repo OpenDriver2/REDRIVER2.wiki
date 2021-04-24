@@ -42,7 +42,6 @@ flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flath
 flatpak --user install flathub org.freedesktop.Platform/x86_64/20.08 -y
 flatpak --user install flathub org.freedesktop.Platform.Compat.i386/x86_64/20.08 -y
 flatpak --user install flathub org.freedesktop.Platform.GL32/x86_64/20.08 -y
-
 ```
 Finalement, installer le paquet: `flatpak install io.github.opendriver2.Redriver2.flatpak`
 Les fichiers du jeu Driver 2 doivent être déposés dans le dossier suivant: `~/.var/app/io.github.opendriver2.Redriver2/data`
