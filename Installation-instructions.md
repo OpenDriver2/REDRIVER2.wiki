@@ -1,4 +1,5 @@
 Страница так же доступна на [русском языке](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:RU)
+Cette page est également disponible en [français](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions:FR)
 
 ## Before installation
 You need to own a copy of your both Driver 2 CDs to play the game. 
@@ -30,10 +31,25 @@ Supported versions:
 - Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_redriver2_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 
 ## Installing (Linux)
+### Installing from source
 Steps are same as Windows except paths and you'll need to install additional libraries as game can be run only on **i386** platform:
 - `libsdl2-2.0-0:i386`
 - `libopenal:i386`
 - `libjpeg-turbo8:i386`
+### Installing the flatpak package
+Download the flatpak file from [Appveyor](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and add the flathub repository and runtimes.
+You can remove the --user to install it system-wide. It requires superuser authorization if you choose the latter.
+
+```
+flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak --user install flathub org.freedesktop.Platform/x86_64/20.08 -y
+flatpak --user install flathub org.freedesktop.Platform.Compat.i386/x86_64/20.08 -y
+flatpak --user install flathub org.freedesktop.Platform.GL32/x86_64/20.08 -y
+
+```
+
+Finally, install the package: `flatpak install io.github.opendriver2.Redriver2.flatpak`
+The Driver 2 game files needs to be put in the following directory: `~/.var/app/io.github.opendriver2.Redriver2/data`
 
 ## Retrieving game video and audio
 0. Download [jPSXdec](https://github.com/m35/jpsxdec/releases) and install latest Java
