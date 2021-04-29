@@ -20,10 +20,10 @@ Versions supportées:
 
 ## Installation (Windows)
 - Transférer les données de vos deux CD **Driver 2** en fichier ISO ou BIN/CUE (utiliser CDMage ou UltraISO)
-- Commencer par extraire seulement le ISO ou BIN/CUE du CD1 vers votre fichier (nous allons mentionner **<your_redriver2_folder>** pour les prochaines étapes) sur votre disque dur (exemple: **"D:\Games\Driver 2\"**) [donc le tout devrait ressembler à cela](https://i.ibb.co/jVXCc0C/extract.png)
+- Commencer par extraire seulement le ISO ou BIN/CUE du CD1 vers un dossier (nous allons mentionner **<your_redriver2_folder>** pour les prochaines étapes) sur votre disque dur (exemple: **"D:\Games\Driver 2\"**). Une fois transféré [le dossier devrait ressembler à cela](https://i.ibb.co/jVXCc0C/extract.png)
 - Si vous avez une version **PAL** vous devez renommer `DRIVER2/GFX/SPLASH1P.TIM` pour `DRIVER2/GFX/SPLASH1N.TIM` (en bref changer **P** pour **N**)
 
-- (Optionnel) aller dans **<your_redriver2_folder>\DRIVER2\FMV** et supprimer tous les fichiers avec l'extension .STR (et conserver les fichiers .SBN). Supprimer également tous les fichiers dans **<your_redriver2_folder>\DRIVER2\XA**
+- (Optionnel) Aller dans **<your_redriver2_folder>\DRIVER2\FMV** et supprimer tous les fichiers avec l'extension .STR (et conserver les fichiers .SBN). Supprimer également tous les fichiers dans **<your_redriver2_folder>\DRIVER2\XA**
 
 - Télécharger la [dernière version](https://github.com/OpenDriver2/REDRIVER2/releases) ou [l'artefact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) et l'extraire dans **<your_redriver2_folder>** [(exemple)](https://i.ibb.co/YpdFLGH/replace.png) [(résultat)](https://i.ibb.co/ZKwsVfh/result.png)
 
@@ -56,8 +56,7 @@ Les fichiers du jeu Driver 2 doivent être déposés dans le dossier suivant: `~
 6. Répéter les étapes 1-5 pour le **CD2** et c'est *complété*.
 
 # Après avoir fait toutes ces étapes
-You also may need MSVC++ Redist 2016-2019 if you haven't already installed:
-Vous avez peut-être besoin également les redistribuables 2016-2019 de Microsoft s'ils ne sont pas déjà installés.
+Vous avez peut-être besoin également des redistribuables 2016-2019 de Microsoft s'ils ne sont pas déjà installés.
 https://aka.ms/vs/16/release/vc_redist.x86.exe
 
 Simplement lancer **REDRIVER2.exe** (icône rouge RED2). Si vous avez installé le jeu incorrectement, vous allez voir des messages d'erreurs.
