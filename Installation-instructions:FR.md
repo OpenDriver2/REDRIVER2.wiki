@@ -1,9 +1,9 @@
 ## Avant l'installation
-Vous devez posséder une copie de driver 2 comprenant les deux CD.
+Vous devez posséder une copie de driver 2 comprenant les deux CDs.
 
-Pour des raisons légales, ce projet ne fournit aucun contenu de driver 2 ainsi, **vous devez** l'obtenir par vous-même.
+Pour des raisons légales, ce projet ne fournit aucun contenu de Driver 2 ainsi, **vous devez** l'obtenir par vous-même.
 
-## Information concernant les différentes version du jeu
+## Informations concernant les différentes versions du jeu
 Il y a deux versions connues du jeu et celles-ci ont des petites [différences](https://github.com/OpenDriver2/REDRIVER2/wiki/Game-version-differences)
 
 Voir http://redump.org/discs/quicksearch/driver-2/ pour plus d'informations.
