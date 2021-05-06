@@ -1,4 +1,3 @@
-# Contributing
 Pull requests which drastically alter the structure or architecture of the code will not be accepted. 
 This is to maintain "sanity" whilst going back through code, comparing to the original MIPS disassembled output.
 Best pull requests are which resolve bugs, finish existing decompiled methods, improve readability, introduce new decompiled methods and improve code documentation.
