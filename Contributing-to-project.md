@@ -69,3 +69,10 @@ Or just run `gen_vc2019.bat` (Windows only)
 Project **must** be targeted for **32-bit** platforms only. This is due to the size of pointers and other types (such as *long* in GCC) being different on 64-bit platforms.
 
 You can also download pre-compiled [nightly builds](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) or the latest [release builds](https://github.com/OpenDriver2/REDRIVER2/releases) as well.
+
+# Where help is needed?
+As the main game decompilation is now completed and refactoring is mostly completed, now we're looking for:
+- Specific platform programmers like for Raspberry Pi, Android, *printers* etc
+- Web version/emscripten programmers
+- Playstation programmers who can fix the most bugs of current PSX build and add features from PC port to it
+- Testers and players!
