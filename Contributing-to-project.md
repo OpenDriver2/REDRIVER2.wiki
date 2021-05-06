@@ -75,4 +75,5 @@ As the main game decompilation is now completed and refactoring is mostly comple
 - Specific platform programmers like for Raspberry Pi, Android, *printers* etc
 - Web version/emscripten programmers
 - Playstation programmers who can fix the most bugs of current PSX build and add features from PC port to it
+- Programmers who can make native re-implementations of PSX APIs for [Psy-Cross layer](https://github.com/OpenDriver2/REDRIVER2/tree/master/src_rebuild/PsyX)
 - Testers and players!
