@@ -21,7 +21,16 @@ Supported versions:
 
 *Other languages to be supported later*
 
-## Installing (Windows)
+## New installation method
+- Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
+- Your game folder next referred as **<your_redriver2_folder>**
+- Move CD1 and CD2 image files to **<your_redriver2_folder>**/install and rename them as **Driver2CD1.bin** and **Driver2CD2.bin** respectively
+- Make sure that **config.ini** section `[cdfs]` points to the right CD1 image file (example: `image=install/Driver2CD1.bin`)
+- Install latest Java runtime
+- Run **_convert_cd_fmv_xa.bat** and wait until completed
+- Run REDRIVER2
+
+## Old installation method
 - Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
 - Extract only CD1 game ISO or BIN/CUE to your folder (next referred as **<your_redriver2_folder>**) on hard drive (example: **"D:\Games\Driver 2\"**) [so it will look like this](https://i.ibb.co/jVXCc0C/extract.png)
 - If you have a **PAL** version, be sure to rename `DRIVER2/GFX/SPLASH1P.TIM` to `DRIVER2/GFX/SPLASH1N.TIM` (change **P** to **N**)
