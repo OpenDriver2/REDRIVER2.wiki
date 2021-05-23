@@ -18,6 +18,7 @@
 
 ## Установка (новый способ)
 - Если у вас диски - снимите образы двух дисков **Driver 2** в формат ISO или BIN/CUE file (используя программу CDMage или UltraISO)
+- Скачайте [последнюю версию REDRIVER2](https://github.com/OpenDriver2/REDRIVER2/releases) или [ночную сборку](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) и извлеките её в **<ВАША_ПАПКА_С_ИГРОЙ>**
 - Переместите образы первого и второго диска в папку **<ВАША_ПАПКА_С_ИГРОЙ>**/install переименуйте их как **Driver2CD1.bin** и **Driver2CD2.bin** соответственно
 - Убедитесь что в **config.ini** в секции `[cdfs]` параметр image указывает на образ диска 1 (пример: `image=install/Driver2CD1.bin`)
 - Установите последнюю версию Java
