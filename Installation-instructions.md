@@ -24,6 +24,7 @@ Supported versions:
 ## New installation method
 - Dump both of your **Driver 2** CDs to ISO or BIN/CUE file (use CDMage or UltraISO)
 - Your game folder next referred as **<your_redriver2_folder>**
+- Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) and extract it to **<your_redriver2_folder>** [(example)](https://i.ibb.co/YpdFLGH/replace.png) [(result)](https://i.ibb.co/ZKwsVfh/result.png)
 - Move CD1 and CD2 image files to **<your_redriver2_folder>**/install and rename them as **Driver2CD1.bin** and **Driver2CD2.bin** respectively
 - Make sure that **config.ini** section `[cdfs]` points to the right CD1 image file (example: `image=install/Driver2CD1.bin`)
 - Install latest Java runtime
