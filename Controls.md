@@ -22,7 +22,8 @@ By default keyboard controls are supported.
 |D-pad|Arrows|D-pad|
 
 Also controller supports analog controls. 
-- Moving any stick to right or up to maximum enables ANALOG mode
+- Moving the left stick DOWN and pressing SELECT+START enables ANALOG mode
+- Moving the left stick UP and pressing SELECT+START disables ANALOG mode
 - Pressing any keyboard controls disables ANALOG mode
 
 ## Controls configuration
