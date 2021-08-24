@@ -19,6 +19,7 @@
 - Lead AI (Find the Clue etc freeroamer) obstacle avoidance is better
 - Added dedicated look back and exit car buttons (L3 and R3 by default)
 - Added config option to disable Chicago bridges
+- Fixed car drifting on Havana ferry and resolve replay inconsistencies
 
 ### Effects/Visuals:
 - In-game cutscene subtitles
