@@ -3,7 +3,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 *Page is WIP and still populated*
 
 ### Fun facts
-- There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car will always *"die"*
+- There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car, it will always *"die"*
 - In cutscenes that has **Tanner or pedestrian**, they will be *always spawned* and they are hidden only by the cleverly picked camera angles.
 - Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
 - According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
