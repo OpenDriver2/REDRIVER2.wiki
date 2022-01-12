@@ -8,7 +8,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
 - According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
 - If player has *specific car model with specific colour*, you **will never** see civilian cars spawned with *same model and same colour as player* until you leave that car.
-- Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) it gives possibility get through the thin walls when entering car back again.
+- Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) it gives possibility to get through the thin walls when entering car back again.
 - **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. As result - if car hits one it will be hit hard in specific direction, or if player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
