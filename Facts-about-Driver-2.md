@@ -12,6 +12,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. As result - if car hits one it will be hit hard in specific direction, or if player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details
+- **Cops'n'Robbers** in Multiplayer was supposed to have civilian traffic enabled, but it was disabled, maybe due to performance problems.
 - **Barriers** nearby lifting bridges in **Chicago** are seen in *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but normally are not visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
 - **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model is still inside LEV file, later found it was placed at the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
 - **Driver 2** has same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
