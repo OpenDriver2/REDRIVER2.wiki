@@ -23,6 +23,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - There is still unused **Puppy Dog Cops mode** that traces back to the *Driver 1* mission *Bait for a trap*. You can now enable it in *Debug Menu of Dev version* of REDRIVER2.
 - There is still leftover **Mini Cars** cheat from **Driver 1** that can be enabled only with gameshark because *it does not exist in menus*. The cheat was reworked and added to menu in REDRIVER2.
 - According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into car is still exists and named *CivGetIn*
+- **Hubcaps code** was *never touched* during Driver 2 development* and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
 
 ### Missions
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
