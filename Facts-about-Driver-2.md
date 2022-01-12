@@ -27,7 +27,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - At night player car lights was supposed to look wide when you choose "In Car" camera like in Driver 1 but because *the code was barely touched* it was bugged and only shown in replay. Fixed in REDRIVER2.
 - All cars in Driver 2 has their **exhaust pipe position** set, but there is *no exhaust* seen in retail (*it only can be seen in first Driver 2 trailer*). Restored in REDRIVER2.
 - Barrel caps was never seen. Fixed in REDRIVER2.
-- **LOD models** was broken for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
+- **LOD models** were not switched for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero and it leads us to next facts:
