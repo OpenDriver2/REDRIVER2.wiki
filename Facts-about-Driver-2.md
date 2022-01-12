@@ -21,6 +21,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - **Driver 2** has only *car light trails* but there are no *trails from traffic lights* unlike in **Driver 1**. As it turned out, that was bug that has same cause as in the fact above.
 - When you start Take a Ride in **Las Vegas** with **Limo**, the limo wheels will be broken after the *Restart*. This happens because the Special Cars has both *LCF* and *spooled from LEV* car cosmetics which are different. The game has to re-spool the cosmetics for *special car slot* from LEV file. This was fixed in REDRIVER2.
 - There is still unused **Puppy Dog Cops mode** that traces back to the *Driver 1* mission *Bait for a trap*. You can now enable it in *Debug Menu of Dev version* of REDRIVER2.
+- There is still leftover **Mini Cars** cheat from **Driver 1** that can be enabled only with gameshark because *it does not exist in menus*. The cheat was reworked and added to menu in REDRIVER2.
 - According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into car is still exists and named *CivGetIn*
 
 ### Missions
