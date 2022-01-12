@@ -28,7 +28,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero and it leads us to next facts:
 - - In **Caine's Compound** Tanner gets *invisible felony* as soon as game starts and the Van was supposed to pursue you as soon as you about to leave the warehouse and get on the road but that was never happened.
-- - In **Car Bomb Getaway** cops were supposed to pursue player as soon as Tanner leaves the explosion aread but it's never happened. This was reworked in REDRIVER2.
+- - In **Car Bomb Getaway** cops were supposed to pursue player as soon as Tanner leaves the explosion area but it's never happened. This was reworked in REDRIVER2.
 - - In **Destroy the Yard** cops were supposed to make an ambush at the player but that's never happened. This was reworked in REDRIVER2.
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
 - Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
