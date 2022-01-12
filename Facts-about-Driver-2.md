@@ -12,7 +12,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 
 ### Cut / Unimplemented / Broken / Unused details
 - **Barriers** near lifting bridges in **Chicago** are seen *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but not normally visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
-- **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model in was still inside LEV file, as well as it was placed in the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
+- **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model is still inside LEV file, later found it was placed at the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
 - **Driver 2** has same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
 - **Hubcapped wheels in Rio** do have fast/rotating wheel texture but it was never seen. As it turns out, it was disabled in *Driver 1* for **New York** (*Rio and New York has same city index 3*) but developers *forgot to remove the hack*. This was fixed in REDRIVER2.
 - **Driver 2** still has lamp breaking code but due to changes to the LEV cell objects and how they work, it was completely broken. Also there was no light pole that has breaking feature. That was restored in REDRIVER2.
