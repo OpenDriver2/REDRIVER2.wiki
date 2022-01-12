@@ -16,7 +16,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 
 ### Missions
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
-- Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards.
+- Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
 
 ### Easter eggs
 Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc? press and hold Circle.
