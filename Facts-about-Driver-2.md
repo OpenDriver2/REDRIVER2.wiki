@@ -1,4 +1,4 @@
-These facts was found during reverse engineering process of Driver 2 in symbols and in content.
+These facts was found during reverse engineering process of Driver 2 in symbols and in the game content.
 
 *Page is WIP and still populated*
 
