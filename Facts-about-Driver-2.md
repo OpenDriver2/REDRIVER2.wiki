@@ -26,6 +26,10 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - **Hubcaps code** was *never touched* during Driver 2 development and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
 
 ### Missions
+- Tanner supposed to have felony but it was always reset to zero and it produces next facts:
+- - In **Caine's Compound** Tanner gets *invisible felony* as soon as game starts and the Van was supposed to pursue you as soon as you about to leave the warehouse and get on the road but that was never happened.
+- - In **Car Bomb Getaway** cops were supposed to pursue player as soon as Tanner leaves the explosion aread but it's never happened.
+- - In **Destroy the Yard** cops were supposed to make an ambush at the player but that's never happened.
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
 - Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
 
