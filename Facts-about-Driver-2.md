@@ -34,6 +34,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
 - Barrel caps was never seen. Fixed in REDRIVER2.
 - **LOD models** was broken for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
+- All cars in Driver 2 has their exhaust pipe position set, but there is no exhaust seen in retail (only can be seen in first Driver 2 trailer). Restored in REDRIVER2.
 
 ### Easter eggs
 Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc then press and hold Circle.
