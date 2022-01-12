@@ -11,7 +11,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) it gives possibility get through the barriers when entering car back again.
 - **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. As result - if car hits one it will be hit hard in specific direction, or if player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
-### Cut / Unimplemented / Broken / Unused details
+### Cut / Unimplemented / Broken / Unused details and notable bugs
 - **Cops'n'Robbers** in Multiplayer was supposed to have civilian traffic enabled, but it was disabled *maybe due to performance problems*. It was re-enabled in REDRIVER2.
 - **Barriers** nearby lifting bridges in **Chicago** are seen in *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but normally are not visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
 - **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model is still inside LEV file, later found it was placed at the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
@@ -24,7 +24,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - There is still leftover **Mini Cars** cheat from **Driver 1** that can be enabled only with gameshark because *it does not exist in menus*. The cheat was reworked and added to menu in REDRIVER2.
 - According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into car is still exists and named *CivGetIn*
 - **Hubcaps code** was *never touched* during Driver 2 development and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
-
+- At night player car lights was supposed to look wide when you choose "In Car" camera like in Driver 1 but because *the code was barely touched* it was bugged and only shown in replay. Fixed in REDRIVER2.
 ### Missions
 - Tanner supposed to have felony but it was always reset to zero and it leads us to next facts:
 - - In **Caine's Compound** Tanner gets *invisible felony* as soon as game starts and the Van was supposed to pursue you as soon as you about to leave the warehouse and get on the road but that was never happened.
