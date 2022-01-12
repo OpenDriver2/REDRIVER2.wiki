@@ -2,13 +2,19 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 
 ### Fun facts
 - There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car will always *"die"*
+- In cutscenes that has *Tanner or pedestrian*, they will be *always spawned* and they are hidden only by the cleverly picked camera angles.
+- Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
+- According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"*, named after Havana Level Designers **Andreas Tawn** and **Steven Adams**
 
 ### Cut / Unimplemented details
 - **Barriers** near lifting bridges in **Chicago** are seen *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but not normally visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
 - **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model in was still inside LEV file, as well as it was placed in the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
+- **Driver 2** has same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
+
 
 ### Missions
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
+- Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards.
 
 ### Easter eggs
 Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc? press and hold Circle.
