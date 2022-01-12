@@ -25,6 +25,9 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into car is still exists and named *CivGetIn*
 - **Hubcaps code** was *never touched* during Driver 2 development and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
 - At night player car lights was supposed to look wide when you choose "In Car" camera like in Driver 1 but because *the code was barely touched* it was bugged and only shown in replay. Fixed in REDRIVER2.
+- All cars in Driver 2 has their **exhaust pipe position** set, but there is *no exhaust* seen in retail (*it only can be seen in first Driver 2 trailer*). Restored in REDRIVER2.
+
+
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero and it leads us to next facts:
 - - In **Caine's Compound** Tanner gets *invisible felony* as soon as game starts and the Van was supposed to pursue you as soon as you about to leave the warehouse and get on the road but that was never happened.
@@ -34,7 +37,6 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
 - Barrel caps was never seen. Fixed in REDRIVER2.
 - **LOD models** was broken for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
-- All cars in Driver 2 has their exhaust pipe position set, but there is no exhaust seen in retail (only can be seen in first Driver 2 trailer). Restored in REDRIVER2.
 
 ### Easter eggs
 Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc then press and hold Circle.
