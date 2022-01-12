@@ -1,4 +1,7 @@
-These facts was found during reverse engineering process of Driver 2 in symbols.
+These facts was found during reverse engineering process of Driver 2 in symbols and in content.
+
+### Fun facts
+- There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car will always *"die"*
 
 ### Cut / Unimplemented details
 - **Barriers** near lifting bridges in **Chicago** are seen *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but not normally visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
