@@ -7,7 +7,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - In cutscenes that has *Tanner or pedestrian*, they will be *always spawned* and they are hidden only by the cleverly picked camera angles.
 - Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
 - According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
-- There is still unused **Puppy Dog Cops mode** that leads to the *Driver 1* mission *Bait for a trap*. You can now enable it in *Debug Menu of Dev version* of REDRIVER2.
+- There is still unused **Puppy Dog Cops mode** that traces back to the *Driver 1* mission *Bait for a trap*. You can now enable it in *Debug Menu of Dev version* of REDRIVER2.
 
 ### Cut / Unimplemented / Broken details
 - **Barriers** near lifting bridges in **Chicago** are seen *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but not normally visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
