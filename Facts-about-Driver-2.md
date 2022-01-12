@@ -1,4 +1,5 @@
 These facts was found during reverse engineering process of Driver 2 in symbols and in content.
+*Page is WIP and still populated*
 
 ### Fun facts
 - There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car will always *"die"*
