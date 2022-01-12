@@ -8,11 +8,11 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
 - According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
 - If player has *specific car model with specific colour*, you **will never** see civilian cars spawned with *same model with same colour as player* until you leave that car.
+- **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. As result - if car hits one it will be hit hard in specific direction, or if player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details
 - **Barriers** near lifting bridges in **Chicago** are seen *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but not normally visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
 - **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model in was still inside LEV file, as well as it was placed in the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
-- **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. This was fixed in REDRIVER2.
 - **Driver 2** has same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
 - **Hubcapped wheels in Rio** do have fast/rotating wheel texture but it was never seen. As it turns out, it was disabled in *Driver 1* for **New York** (*Rio and New York has same city index 3*) but developers *forgot to remove the hack*. This was fixed in REDRIVER2.
 - **Driver 2** still has lamp breaking code but due to changes to the LEV cell objects and how they work, it was completely broken. Also there was no light pole that has breaking feature. That was restored in REDRIVER2.
