@@ -26,7 +26,8 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - **Hubcaps code** was *never touched* during Driver 2 development and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
 - At night player car lights was supposed to look wide when you choose "In Car" camera like in Driver 1 but because *the code was barely touched* it was bugged and only shown in replay. Fixed in REDRIVER2.
 - All cars in Driver 2 has their **exhaust pipe position** set, but there is *no exhaust* seen in retail (*it only can be seen in first Driver 2 trailer*). Restored in REDRIVER2.
-
+- Barrel caps was never seen. Fixed in REDRIVER2.
+- **LOD models** was broken for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero and it leads us to next facts:
@@ -35,8 +36,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - - In **Destroy the Yard** cops were supposed to make an ambush at the player but that's never happened. This was reworked in REDRIVER2.
 - When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
 - Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
-- Barrel caps was never seen. Fixed in REDRIVER2.
-- **LOD models** was broken for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
+
 
 ### Easter eggs
 Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc then press and hold Circle.
