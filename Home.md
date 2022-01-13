@@ -6,4 +6,6 @@ Welcome to the REDRIVER2 wiki!
 
 [Controls mapping](https://github.com/OpenDriver2/REDRIVER2/wiki/Controls)
 
+[Fun facts you might not know about Driver 2](https://github.com/OpenDriver2/REDRIVER2/wiki/Facts-about-Driver-2)
+
 This is work in progress WIKI and it will be populated over time.
