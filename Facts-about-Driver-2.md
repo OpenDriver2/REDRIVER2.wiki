@@ -4,14 +4,14 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 
 ### Fun facts
 - Despite the fact the game *is 3D*, the collision detection between cars and buildings is performed **in 2D** manner.
-- **All chases** (except Find the Clue, Steal the Keys and Save Jones) are pre-recorded by the developers and stored simply as the replay files. This explains infinite mass of chased cars.
-- **Find the Clue, Steal the Keys and Save Jones** getaway cars has complex AI called **FreeRoamer Lead AI** in the code, which was pretty advanced at the time. It was able to analyze road for obstcles and had complex behaviours and intentions *to fool the player, panic, etc.*. But because of Playstation RAM limitation it could not be used alongside with Cop AI.
-- There is *maximum of 20 cars* that can be spawn nearby the player. **Second car** in the list/slot will always have **music on** and if it will recieve heavy hit from cop or player car, it will always *"die"*
-- In cutscenes that has **Tanner or pedestrian**, they will be *always in cutscene* from the beginning. They are hidden only by the cleverly picked camera angles and timing.
-- Only two cop cars can emit siren sound due to Playstation sound channel limitation - 16 channels for game sounds, 8 channels for music
-- According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
-- If player has *specific car model with specific colour*, you **will never** see civilian cars spawned with *same model and same colour as player* until you leave that car.
-- Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) it gives possibility to get through the thin walls when entering car back again.
+- **All chases** (except Find the Clue, Steal the Keys and Save Jones) are pre-recorded by the developers and stored simply as replay files. This explains the infinite mass of chased cars.
+- **Find the Clue, Steal the Keys and Save Jones** getaway cars have complex AI called **FreeRoamer Lead AI** in the code, which was pretty advanced at the time. It was able to analyze roads for obstacles and had complex behaviours and intentions *to fool the player, panic, etc.*. But because of the Playstation's limited RAM it could not be used alongside with Cop AI.
+- There is a *maximum of 20 cars* that can be spawned nearby the player. The **second car** in the list/slot will always have **music on** and if it is hit hard by a cop or player car, it will always *"die"*.
+- In cutscenes that have **Tanner or pedestrians**, these will be *always in the cutscene* from the beginning. They are hidden only by the cleverly picked camera angles and timing.
+- Only two cop cars can emit siren sound at the same time due to Playstation sound channel limitations - 16 channels for game sounds, 8 channels for music.
+- According to the source code, the **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana level designers **Andreas Tawn** and **Steven Adams**.
+- If the player is inside a *specific car model with a specific colour*, civilian cars **will never** be spawned with *the same model and same colour as the player* until you leave that car.
+- Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) this opens the possibility to get through the thin walls when entering car back again.
 - **Vegas Trains** in Take a Ride still have an assumed velocity. It was hard-coded for *"Beat the train"*, but it was forgotten to limit it to this specific mission. As a result, if a car touches a train, it will be hit hard in a specific direction; or if the player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
