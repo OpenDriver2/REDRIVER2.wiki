@@ -17,31 +17,31 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
 - **Cops'n'Robbers** in Multiplayer was supposed to have civilian traffic enabled, but it was disabled *maybe due to performance problems*. It was re-enabled in REDRIVER2.
 - **Barriers** nearby lifting bridges in **Chicago** are seen in *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but normally are not visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
-- **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but model is still inside LEV file, later found it was placed at the rail but was not visible as same as *barriers in Chicago*. It was implemented in REDRIVER2.
-- **Driver 2** has same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
-- **Hubcapped wheels in Rio** do have fast/rotating wheel texture but it was never seen. As it turns out, it was disabled in *Driver 1* for **New York** (*Rio and New York has same city index 3*) but developers *forgot to remove the hack*. This was fixed in REDRIVER2.
-- **Driver 2** still has lamp breaking code but due to changes to the LEV cell objects and how they work, it was completely broken. Also there is no light pole that has breaking feature. That was restored in REDRIVER2 and introduced in Havana.
-- **Driver 2** has only *car light trails* but there are no *trails from traffic lights* unlike in **Driver 1**. As it turned out, that was bug that has same cause as in the fact above.
-- When you start Take a Ride in **Las Vegas** with **Limo**, the limo wheels will be broken after the *Restart*. This happens because the Special Cars has both *LCF* and *spooled from LEV* car cosmetics which are different. The game has to re-spool the cosmetics for *special car slot* from LEV file. This was fixed in REDRIVER2.
-- There is still unused **Puppy Dog Cops mode** that traces back to the *Driver 1* mission *Bait for a trap*. You can now enable it in *Debug Menu of Dev version* of REDRIVER2.
-- There is still leftover **Mini Cars** cheat from **Driver 1** that can be enabled only with gameshark because *it does not exist in menus*. The cheat was reworked and added to menu in REDRIVER2.
-- According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into car is still exists and named *CivGetIn*
-- **Hubcaps code** was *never touched* during Driver 2 development and work exactly the same like in Driver 1. Hubcaps was completely reworked in REDRIVER2.
-- At night player car lights was supposed to look wide when you choose "In Car" camera like in Driver 1 but because *the code was barely touched* it was bugged and only shown in replay. Fixed in REDRIVER2.
-- All cars in Driver 2 has their **exhaust pipe position** set, but there is *no exhaust* seen in retail (*it only can be seen in first Driver 2 trailer*). Restored in REDRIVER2.
-- Barrel caps was never seen. Fixed in REDRIVER2.
+- **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but its model is still inside the LEV file. It was later found placed on the rail but was not visible for the same reason as the *barriers in Chicago*. It was implemented in REDRIVER2.
+- **Driver 2** has the same *four* 3D target arrow models (*Arrow*, *Exclamation mark*, *Timer*, *Max speed/stop zone*) as **Driver 1** but never uses all of them.
+- **Hubcapped wheels in Rio** do have a fast/rotating wheel texture but that was never seen. As it turns out, it had been disabled in *Driver 1* for **New York** (*Rio and New York have the same city index 3*) but developers *forgot to remove the hack*. This was fixed in REDRIVER2.
+- **Driver 2** still has lamp breaking code but due to changes to the LEV cell objects and how they work, it was completely broken. Also there is no light pole that has the breaking feature. That was restored in REDRIVER2 and introduced in Havana.
+- **Driver 2** has only *car light trails* but there are no *trails from traffic lights* unlike in **Driver 1**. As it turned out, this was a bug with the same cause as in the fact above.
+- When you start Take a Ride in **Las Vegas** with **Limo**, the limo wheels will be broken after a *Restart*. This happens because the Special Cars have both *LCF* and *spooled from LEV* car cosmetics, which differ. The game has to re-spool the cosmetics for the *special car slot* from the LEV file. This was fixed in REDRIVER2.
+- There is still an unused **Puppy Dog Cops mode** that traces back to the *Driver 1* mission *Bait for a trap*. You can now enable it in the *Debug Menu of the Dev version* of REDRIVER2.
+- There is still a leftover **Mini Cars** cheat from **Driver 1** that can be enabled only with gameshark because *it does not exist in menus*. The cheat was reworked and added to the menu in REDRIVER2.
+- According to the game code, **pedestrians** were supposed to be able to *get into parked cars and drive away*. The function for getting into a car still exists and is named *CivGetIn*.
+- **Hubcaps code** was *never touched* during Driver 2 development and works exactly like in Driver 1. Hubcaps code was completely reworked in REDRIVER2.
+- At night, player car lights were supposed to look wide when you choose "In Car" camera like in Driver 1, but because *the code was barely touched* it was bugged and the wide lights only showed in replay. Fixed in REDRIVER2.
+- All cars in Driver 2 have their **exhaust pipe position** set, but there is *no exhaust* seen in the retail version (*it only can be seen in the first Driver 2 trailer*). Restored in REDRIVER2.
+- Barrel caps were never visible. Fixed in REDRIVER2.
 - **LOD models** were not switched for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
 
 ### Missions
-- Tanner is supposed to have pedestrian felony but it was always reset to zero and it leads us to next facts:
-    - In **Caine's Compound** Tanner gets *invisible felony* as soon as game starts and the Van was supposed to pursue you as soon as you about to leave the warehouse and get on the road but that was never happened.
-    - In **Car Bomb Getaway** cops were supposed to pursue player as soon as Tanner leaves the explosion area but it's never happened. This was reworked in REDRIVER2.
-    - In **Destroy the Yard** cops were supposed to make an ambush at the player but that's never happened. This was reworked in REDRIVER2.
-- When you have to steal limo with cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
-- Initially in **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
+- Tanner is supposed to have pedestrian felony but it was always reset to zero, which leads us to the following facts:
+    - In **Caine's Compound**, Tanner gets *invisible felony* as soon as the mission starts. The Van was supposed to pursue you as soon as you are about to leave the warehouse and get on the road, but that was never realized.
+    - In **Car Bomb Getaway**, cops were supposed to pursue the player as soon as Tanner leaves the explosion area but that never happened. This was reworked in REDRIVER2.
+    - In **Destroy the Yard**, cops were supposed to make an ambush at the player but that never happened. This was reworked in REDRIVER2.
+- When you have to steal the limo with a cop car in **Caine's Cash**, you can *pull limo over* by **turning siren ON**
+- Initially in the **Caine's Cash** cutscene, Tanner was not supposed drive out. This is explained by the **alarm sound** raised by the guards which never heard due to far distance.
 
 
 ### Easter eggs
-Havana has "I Have The Power" easter egg. Start take a ride, exit the car and go to cemetery (Necrópolis Colón) arc then press and hold Circle.
+Havana has an "I Have The Power" easter egg. Start Take a ride, exit the car and go to the cemetery (Necrópolis Colón) arc. Then press and hold Circle.
  - Weather will become rainy
  - Civilian cars will behave strange
