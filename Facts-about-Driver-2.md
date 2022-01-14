@@ -12,7 +12,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - According to the code, **Havana secret base** is named *"Drea And Steve's Evil Lair"* after Havana Level Designers **Andreas Tawn** and **Steven Adams**
 - If player has *specific car model with specific colour*, you **will never** see civilian cars spawned with *same model and same colour as player* until you leave that car.
 - Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) it gives possibility to get through the thin walls when entering car back again.
-- **Vegas Trains** in Take A Ride still has velocity due to hardcoding **not being** applied by the mission number, *unlike the other missions*. As result - if car hits one it will be hit hard in specific direction, or if player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
+- **Vegas Trains** in Take a Ride still have an assumed velocity. It was hard-coded for *"Beat the train"*, but it was forgotten to limit it to this specific mission. As a result, if a car touches a train, it will be hit hard in a specific direction; or if the player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
 - **Cops'n'Robbers** in Multiplayer was supposed to have civilian traffic enabled, but it was disabled *maybe due to performance problems*. It was re-enabled in REDRIVER2.
