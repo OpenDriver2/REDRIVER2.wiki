@@ -15,7 +15,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - **Vegas Trains** in Take a Ride still have an assumed velocity. It was hard-coded for *"Beat the train"*, but it was forgotten to limit it to this specific mission. As a result, if a car touches a train, it will be hit hard in a specific direction; or if the player as pedestrian steps into it, he will die. This was fixed in REDRIVER2.
 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
-- **Trailblazer** and **Gate race** were supposed to appear in Multiplayer. The code is complete, but there were no missions made for these modes.
+- **Trailblazer** and **Gate race** were supposed to appear in Multiplayer. The code is complete for **Gate race**, but there were no missions made for these modes.
 - **Cops'n'Robbers** in Multiplayer was supposed to have civilian traffic enabled, but it was disabled *maybe due to performance problems*. It was re-enabled in REDRIVER2.
 - **Barriers** nearby lifting bridges in **Chicago** are seen in *multiplayer levels* and as it turns out, barriers are still placed in *non-multiplayer levels* but normally are not visible due to how cell object lists work. Also 1.0 version of the game has them raised while in 1.1 they are down.
 - **Las Vegas Monorail** near *Luxor Hotel* was unimplemented but its model is still inside the LEV file. It was later found placed on the rail but was not visible for the same reason as the *barriers in Chicago*. It was implemented in REDRIVER2.
