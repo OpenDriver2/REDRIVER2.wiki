@@ -32,6 +32,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - All cars in Driver 2 have their **exhaust pipe position** set, but there is *no exhaust* seen in the retail version (*it only can be seen in the first Driver 2 trailer*). Restored in REDRIVER2.
 - Barrel caps were never visible. Fixed in REDRIVER2.
 - **LOD models** were not switched for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
+- Light poles in **Navy Pier** and **Lakes** were not working because of small mistake in the code. Fixed in REDRIVER2.
 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero, which leads us to the following facts:
