@@ -3,7 +3,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 *Page is WIP and still populated*
 
 ### Fun facts
-- Despite the fact the game *is 3D*, the collision detection between cars and buildings is performed **in 2D** manner.
+- Despite the fact the game *is 3D*, the collision detection between cars and buildings is performed **in 2D** manner. Car vs Car collisions are in 3D.
 - **All chases** (except Find the Clue, Steal the Keys and Save Jones) are pre-recorded by the developers and stored simply as replay files. This explains the infinite mass of chased cars.
 - **Find the Clue, Steal the Keys and Save Jones** getaway cars have complex AI called **FreeRoamer Lead AI** in the code, which was pretty advanced at the time. It was able to analyze roads for obstacles and had complex behaviours and intentions *to fool the player, panic, etc.*. But because of the Playstation's limited RAM it could not be used alongside with Cop AI.
 - There is a *maximum of 20 cars* that can be spawned nearby the player. The **second car** in the list/slot will always have **music on** and if it is hit hard by a cop or player car, it will always *"die"*.
