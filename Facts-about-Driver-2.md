@@ -13,7 +13,6 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - If the player is inside a *specific car model with a specific colour*, civilian cars **will never** be spawned with *the same model and same colour as the player* until you leave that car.
 - Undamaged cars are **not colliding** with buildings and barriers and loosely collide with the ground. In a *combination* with allowing Tanner to leave car in *unusual ways* (rear wheels in air/sliding sideways) this opens the possibility to get through the thin walls when entering car back again.
 - **Vegas Trains** in Take a Ride still have an assumed velocity. It was hard-coded for *"Beat the train"*, but it was forgotten to limit it to this specific mission. As a result, if a car touches a train, it will be hit hard in a specific direction; or if the player as pedestrian steps into it, he will die with **"You Drowned"** message. This was fixed in REDRIVER2.
-- Driver 2 (and even Driver 1) has **birds**! But they will never appear in Driver 2 due to code being removed, and also they will never appear in Driver 1 both on PC and Playstation due to nature of RNG and how game coded and developers completely forgot about it.
 
 ### Cut / Unimplemented / Broken / Unused details and notable bugs
 - **Trailblazer** and **Gate race** were supposed to appear as *Multiplayer* modes. The code is complete for **Gate race**, but there were no missions made for these modes.
@@ -34,6 +33,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Barrel caps were never visible. Fixed in REDRIVER2.
 - **LOD models** were not switched for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
 - Light poles in **Navy Pier** and **Lakes** were not working because of small mistake in the code. Fixed in REDRIVER2.
+- Driver 2 (and even Driver 1) has **birds**! But they will never appear in Driver 2 due to code being removed, and also they will never appear in Driver 1 both on PC and Playstation due to nature of RNG and how game coded and developers completely forgot about it. Restored in REDRIVER2.
 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero, which leads us to the following facts:
