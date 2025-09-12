@@ -33,7 +33,7 @@ These facts was found during reverse engineering process of Driver 2 in symbols 
 - Barrel caps were never visible. Fixed in REDRIVER2.
 - **LOD models** were not switched for light poles, traffic lights and *Chicago train tracks*. Fixed in REDRIVER2.
 - Light poles in **Navy Pier** and **Lakes** were not working because of small mistake in the code. Fixed in REDRIVER2.
-- Driver 2 (and even Driver 1) has **birds**! But they will never appear in Driver 2 due to code being removed, and also they will never appear in Driver 1 both on PC and Playstation due to nature of RNG and how game coded and developers completely forgot about it. Restored in REDRIVER2.
+- Driver 2 (and even Driver 1) has **birds**! But they will never appear in Driver 2 due to code being removed, and also they will never appear in Driver 1 both on PC and Playstation due to RNG check set to so rare number it never triggered and developers possibly forgot about it. In Driver 2 bird textures still exist in Chicago and Vegas. Functioning is restored in REDRIVER2.
 
 ### Missions
 - Tanner is supposed to have pedestrian felony but it was always reset to zero, which leads us to the following facts:
