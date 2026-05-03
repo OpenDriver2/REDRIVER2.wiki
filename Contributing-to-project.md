@@ -5,19 +5,6 @@ Best pull requests are which resolve bugs, finish existing decompiled methods, i
 It's also good to see which issues have more priority to work with here:
 https://github.com/OpenDriver2/REDRIVER2/contribute
 
-#### Markers for decompiled function names, code, etc
-
-- [D] = decompiled
-- [T] = debugged and tested
-- [A] = altered code - debugging purposes or not being able to compile or run.... Can be used anywhere in the code, structures etc
-
-### Base Versions
-- **SLES-02996/SLES-12996** - 1.0 Italian version (look for `ITALIAN.SYM` existence)
-- **SLES-02997/SLES-12997** - 1.0 Spanish version (look for `SPANISH.SYM` existence)
-
-### Game Content
-See [Wiki/Installation Instructions](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions)
-
 # Building for Windows
 
 0. Clone repository **with submodules** using any GIT UI application OR
@@ -45,6 +32,9 @@ Project is configured to use [AppVeyor](https://www.appveyor.com/). Be sure to c
 
 You can also find [nightly builds](https://ci.appveyor.com/project/SoapyMan/redriver2/branch/master) or the latest [release builds](https://github.com/OpenDriver2/REDRIVER2/releases) as well.
 
+# Game Content
+See [Wiki/Installation Instructions](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions)
+
 # Where help is needed?
 As the main game decompilation is now completed and refactoring is mostly completed, now we're looking for:
 - Specific platform programmers like for Raspberry Pi, Android, *printers* etc
@@ -52,3 +42,14 @@ As the main game decompilation is now completed and refactoring is mostly comple
 - Playstation programmers who can fix the most bugs of current PSX build and add features from PC port to it
 - Programmers who can make native re-implementations of PSX APIs for [Psy-Cross layer](https://github.com/OpenDriver2/REDRIVER2/tree/master/src_rebuild/PsyX)
 - Testers and players!
+
+# Extra information about the code
+
+### Markers for decompiled function names, code, etc
+- [D] = decompiled
+- [T] = debugged and tested
+- [A] = altered code - debugging purposes or not being able to compile or run.... Can be used anywhere in the code, structures etc
+
+### Binaries used to decompile the game
+- **SLES-02996/SLES-12996** - 1.0 Italian version (look for `ITALIAN.SYM` existence)
+- **SLES-02997/SLES-12997** - 1.0 Spanish version (look for `SPANISH.SYM` existence)
