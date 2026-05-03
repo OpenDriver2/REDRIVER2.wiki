@@ -11,64 +11,39 @@ https://github.com/OpenDriver2/REDRIVER2/contribute
 - [T] = debugged and tested
 - [A] = altered code - debugging purposes or not being able to compile or run.... Can be used anywhere in the code, structures etc
 
-# Base Versions
+### Base Versions
 - **SLES-02996/SLES-12996** - 1.0 Italian version (look for `ITALIAN.SYM` existence)
 - **SLES-02997/SLES-12997** - 1.0 Spanish version (look for `SPANISH.SYM` existence)
 
-# Game Content
+### Game Content
 See [Wiki/Installation Instructions](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions)
 
-# Prerequisites
-You'll need to acquire a few dependencies in order to start developing for **REDRIVER2**.
+# Building for Windows
 
-The default location for dependencies are in the `src_rebuild\dependencies` folder:
+0. Clone repository **with submodules** using any GIT UI application OR
+- type in command prompt `git clone --recurse-submodules git@github.com:OpenDriver2/REDRIVER2.git`
+1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) with C++ support and Windows application development
+2. Launch `windows_dev_prepare.ps1`. Needed Visual Studio 2022 will be opened automatically with solution file.
+3. Select `Release_Dev x64` configuration and press Ctrl+B or F7 to build entire solution.
+
+# Building for Linux
+0. Clone repository **with submodules** in terminal `git clone --recurse-submodules git@github.com:OpenDriver2/REDRIVER2.git`
+1. Install dependencies:
+- Ubuntu: `apt-get install libsdl2-dev libopenal-dev libjpeg-turbo8-dev`
+- RHEL/Fedora: `dnf install SDL2-devel openal-soft-devel libjpeg-turbo-devel`
+2. Install Premake5 and build
+```bash
+cd src_rebuild
+curl https://github.com/premake/premake-core/releases/download/v5.0.0-beta1/premake-5.0.0-beta1-linux.tar.gz -Lo premake5.tar.gz
+tar xvf premake5.tar.gz
+
+cd build && make config=release_dev_x64
 ```
-SDL2_DIR = <dependencies>\SDL2
-OPENAL_DIR = <dependencies>\openal-soft
-JPEG_DIR = <dependencies>\jpeg
-```
+# CI/CD builds
 
-Alternatively, you can set environment variables like so:
-```
-SDL2_DIR = <your_dependency_folder>\SDL2-2.0.12
-OPENAL_DIR = <your_dependency_folder>\openal-soft-1.20.1-bin
-JPEG_DIR = <your_dependency_folder>\jpeg-9d
-```
+Project is configured to use [AppVeyor](https://www.appveyor.com/). Be sure to check [configuration file](https://github.com/OpenDriver2/REDRIVER2/blob/master/appveyor.yml) and [build scripts](https://github.com/OpenDriver2/REDRIVER2/tree/master/.appveyor) for your fork.
 
-Once you've got your folder(s) setup, you'll need to download the following dependencies.
-
-## SDL 2
-- [Download](https://www.libsdl.org/release/SDL2-devel-2.0.12-VC.zip)
-
-Place all files in your `SDL2_DIR` directory.
-
-## OpenAL-Soft
-- [Download](https://openal-soft.org/openal-binaries/openal-soft-1.20.1-bin.zip)
-
-Place all files in your `OPENAL_DIR` directory.
-
-## JPEG
-- [Download](http://www.ijg.org/files/jpegsr9d.zip)
-
-Place all files in your `JPEG_DIR` directory.
-
-You'll also need to rename `jconfig.xx` (proper one for your platform) to `jconfig.h`. 
-For *Windows / Visual Studio* this means renaming `jconfig.vc` to `jconfig.h`.
-
-## Premake 5
-- [Download](https://github.com/premake/premake-core/releases/download/v5.0.0-alpha15/premake-5.0.0-alpha15-windows.zip)
-
-Place `premake5.exe` in your `src_rebuild` folder in order to generate project files.
-
-Make sure you have downloaded all other dependencies first before running premake.
-
-Next you need to run `premake5 <target IDE>`, see premake documentation;
-Or just run `gen_vc2019.bat` (Windows only)
-
-# Compiling
-Project **must** be targeted for **32-bit** platforms only. This is due to the size of pointers and other types (such as *long* in GCC) being different on 64-bit platforms.
-
-You can also download pre-compiled [nightly builds](https://ci.appveyor.com/project/SoapyMan/redriver2-10jm8/branch/master) or the latest [release builds](https://github.com/OpenDriver2/REDRIVER2/releases) as well.
+You can also find [nightly builds](https://ci.appveyor.com/project/SoapyMan/redriver2/branch/master) or the latest [release builds](https://github.com/OpenDriver2/REDRIVER2/releases) as well.
 
 # Where help is needed?
 As the main game decompilation is now completed and refactoring is mostly completed, now we're looking for:
