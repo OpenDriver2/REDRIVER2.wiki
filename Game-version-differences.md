@@ -12,8 +12,9 @@ Code differences:
 
 Content differences from 1.0:
 - Rebuilt level files
-- Havana - attempt to fix secret base rendering by de-hardcoding with using surface indexes
-- Chicago - blocked road near **"Chicago Water Tower"** landmark
+- Havana - attempt to fix secret base rendering performance by de-hardcoding with using surface indexes
+- Chicago - blocked road near **"Chicago Water Tower"** landmark\
+- Chicago - barriers appear raised while 1.0 has them not
 - **TODO...**
 
 ## "Bootleg" versions
