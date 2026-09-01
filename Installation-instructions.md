@@ -26,7 +26,7 @@ Supported versions:
 1. Your game folder next referred as **<your_redriver2_folder>**
 2. Download the [latest release](https://github.com/OpenDriver2/REDRIVER2/releases) or [artifact](https://ci.appveyor.com/project/SoapyMan/redriver2/branch/master) and extract it to **<your_redriver2_folder>**
 3. Get the [Launcher](https://github.com/OpenDriver2/Launcher/releases) and place it to **<your_redriver2_folder>**
-4. Install latest Java runtime
+4. Install latest [Java runtime](https://www.java.com/en/download/)
 5. Run Launcher, click "Setup wizard" and chose CD1 and CD2 images and click "Install"
 6. Click "Launch game"
 
