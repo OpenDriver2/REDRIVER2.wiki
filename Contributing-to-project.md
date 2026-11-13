@@ -3,7 +3,7 @@ This is to maintain "sanity" whilst going back through code, comparing to the or
 Best pull requests are which resolve bugs, finish existing decompiled methods, improve readability, introduce new decompiled methods and improve code documentation.
 
 It's also good to see which issues have more priority to work with here:
-https://github.com/OpenDriver2/REDRIVER2/contribute
+https://github.com/OpenDriver2/REDRIVER/contribute
 
 # Building for Windows
 
